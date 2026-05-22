@@ -1,0 +1,19 @@
+:root {
+  --main-color: #00315e;
+  --white-color: #fff;
+  --second-color: #4fb7b3;
+   --hover-color: #6ec1e4;
+  --text-color: #000;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Cairo", sans-serif;
+}
+
+body {
+  background-color: var(--white-color);
+  color: var(--text-color);
+}
